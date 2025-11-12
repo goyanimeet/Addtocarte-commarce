@@ -1,0 +1,55 @@
+[
+  {
+    "$schema": "https://ui.shadcn.com/schema.json"
+  },
+  {
+    "style": "new-york"
+  },
+  {
+    "tailwind": {
+      "config": "tailwind.config.js"
+    }
+  },
+  {
+    "tailwind": {
+      "css": "styles/global.css"
+    }
+  },
+  {
+    "tailwind": {
+      "baseColor": "neutral"
+    }
+  },
+  {
+    "aliases": {
+      "utils": "@/lib/utils"
+    }
+  },
+  {
+    "aliases": {
+      "components": "@/components"
+    }
+  },
+  {
+    "aliases": {
+      "ui": "@/app/ui"
+    }
+  },
+  {
+    "aliases": {
+      "lib": "@/lib"
+    }
+  },
+  {
+    "aliases": {
+      "hooks": "@/hooks"
+    }
+  },
+  {
+    "registries": {
+      "@v0": "https://v0.dev/chat/b/{name}",
+      "@acme": "https://registry.acme.com/{name}.json",
+      "@internal": "https://internal.company.com/{name}.json"
+    }
+  }
+]
